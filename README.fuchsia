@@ -1,0 +1,7 @@
+Name: pytoml
+Upstream git: https://github.com/avakar/pytoml
+Description:
+
+A python implementation of a strict parser and writer for TOML (Tom's
+Markup Language) files.
+
