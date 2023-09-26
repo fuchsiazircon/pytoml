@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36b05561_6932aa1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33718
+      },
+      "writtenOn": "2023-09-26T21:45:03Z",
+      "side": 1,
+      "message": "I never got around to deciding on this, so Joseph gets to inherit this decision. It never seems high priority though",
+      "revId": "6848e80c98b31394b8ae4d3e36e9223f8ba48198",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
